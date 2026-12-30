@@ -1,0 +1,25 @@
+$ python todo.py list
+1. [x] Read chapter 1 of the sample handbook
+2. [ ] Write three practice functions
+3. [ ] Tidy the project folder
+
+$ python todo.py add Practice JSON files
+Added: Practice JSON files
+
+$ python todo.py done 1
+Marked task 1 as done: Read chapter 1 of the sample handbook
+
+$ python todo.py list
+1. [x] Read chapter 1 of the sample handbook
+2. [ ] Write three practice functions
+3. [ ] Tidy the project folder
+4. [ ] Practice JSON files
+
+$ python todo.py add "   "
+Please provide a non-empty task title.
+
+$ python todo.py done abc
+Task number must be a valid integer.
+
+$ python todo.py done 99
+Please choose a task number between 1 and 4.
