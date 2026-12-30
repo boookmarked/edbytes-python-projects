@@ -1,0 +1,14 @@
+$ python word_report.py
+Word report for notes.txt
+Lines: 11
+Words: 108
+Top 5 words:
+  the: 8
+  and: 6
+  reading: 5
+  books: 4
+  library: 3
+
+$ python word_report.py missing.txt
+Word report for missing.txt
+Sorry, the file 'missing.txt' was not found.
